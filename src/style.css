@@ -262,6 +262,11 @@ html.lenis body {
   display: none;
 }
 
+/* Ensure mobile snap carousel moves one by one */
+.beneficios-carousel > div {
+  scroll-snap-stop: always;
+}
+
 /* Benefício carousel dot active state */
 .beneficio-dot.active {
   width: 1.5rem;
